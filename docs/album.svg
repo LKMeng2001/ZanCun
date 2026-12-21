@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 460">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#91c9c4"/><stop offset=".46" stop-color="#ffe4b5"/><stop offset="1" stop-color="#ff9874"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#f9ad7f"/><stop offset="1" stop-color="#619e97"/></linearGradient>
+ <filter id="shade" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#244439" flood-opacity=".18"/></filter>
+ <pattern id="lines" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="7" fill="#fff" opacity=".23"/></pattern>
+</defs>
+<path d="M56 240Q37 103 217 69T469 203Q520 392 324 410T56 240" fill="#e1efd6"/>
+<g transform="translate(38 96) rotate(-13 122 140)" filter="url(#shade)">
+<rect width="244" height="276" rx="6" fill="white"/>
+<path fill="#adbdb6" d="M13 13H231V231H13Z"/><path fill="#566b66" d="M13 13H231V70L13 55ZM13 169L231 143V231H13Z"/>
+<path stroke="#fffad2" stroke-width="6" d="M13 31l77 9M137 45l94 10"/><path stroke="#f5db88" stroke-width="4" d="M13 215L136 170M65 231L173 180"/>
+<path fill="#e4ebe1" d="M52 22H120V188H52Z"/><path fill="#378876" d="M52 55H120V140H52Z"/><text x="59" y="110" font-family="Arial,sans-serif" font-weight="bold" font-size="39" fill="white">B2</text>
+<path fill="#354e49" d="M120 22L145 35V176L120 188Z"/><path fill="#efb75e" d="M52 157L68 141H85L52 174ZM70 188L117 141H120V155L87 188Z"/>
+<text x="19" y="260" fill="#51665a" font-family="sans-serif" font-size="15">停车位</text>
+</g>
+<g transform="translate(187 63) rotate(9 144 170)" filter="url(#shade)">
+<rect width="288" height="344" rx="6" fill="#fffefa"/>
+<path fill="url(#sky)" d="M14 14H274V282H14Z"/>
+<circle cx="174" cy="140" r="36" fill="#fff8cc"/>
+<path fill="#7d9690" d="M14 115Q58 121 84 142T158 166H14ZM274 132L234 148L204 166H274Z"/>
+<path fill="url(#sea)" d="M14 165H274V282H14Z"/>
+<path stroke="#fff1bc" stroke-width="3" stroke-linecap="round" d="M151 170h48m-40 7h28m-43 8h47m-23 9h37m-50 9h31m-21 10h12m-21 9h40m-31 13h20M34 185h32m153 32h38"/>
+<path d="M62 75q9-2 14 5 4-10 14-10m18-18q7-1 10 4 3-7 10-7" fill="none" stroke="#395952" stroke-width="2.5" stroke-linecap="round"/>
+<path fill="#184b45" d="M14 249Q69 235 144 257T274 240V282H14Z"/>
+<path fill="#113e37" d="M62 254Q52 221 75 197Q63 191 66 176L67 158L80 169Q91 165 102 169L116 158L115 181Q116 193 105 198Q126 222 116 258Z"/>
+<path d="M79 246Q82 265 52 259T30 271" stroke="#113e37" fill="none" stroke-width="10" stroke-linecap="round"/>
+<text x="22" y="320" font-family="sans-serif" font-size="18" fill="#164d42">落日和小猫</text><path fill="#ed8760" d="M246 323C212 301 239 290 246 304C254 290 280 301 246 323"/>
+<path id="tape" fill="#efd983" opacity=".84" d="M78 -10H210V24H78Z"/><path fill="url(#lines)" d="M78 -10H210V24H78Z"/>
+</g>
+<g transform="translate(21 122) rotate(-10)" filter="url(#shade)"><rect width="130" height="51" rx="25" fill="#07564b"/><path fill="#c7f7a4" d="M22 15h17v4l-6 6 6 6v5H22v-5l6-6-6-6Z"/><text x="49" y="32" fill="#fff" font-size="17" font-family="sans-serif">暂存 3 天</text></g>
+<path d="M468 47v46m-23-23h46M82 58v25M69 70h26" stroke="#e69b44" stroke-linecap="round" stroke-width="5"/>
+</svg>

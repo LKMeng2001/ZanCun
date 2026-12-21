@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>暂存 ZanCun · 给照片一个保质期</title>
+<meta name="description" content="暂存是一款免费的 Android 临时照片管理工具。拍照或截图时设好期限，到期自动清理，也能永久保留。下载安卓版，了解安装、权限和清理方式。">
+<link rel="icon" href="logo.svg">
+<style>
+*{box-sizing:border-box}
+:root{--green:#07564b;--ink:#143e36;--dim:#49635c;--rule:#dce5dc;--paper:#fafaf3}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--green);text-underline-offset:5px}
+a:hover{color:#a04e22}
+.wrap{width:min(1100px,89%);margin:auto}
+nav,footer,.brand,.actions,nav div{display:flex;align-items:center;gap:26px}
+nav,footer{justify-content:space-between;padding:23px 0}
+nav a,.brand,.btn{text-decoration:none;font-weight:650}
+.brand{font-size:23px;gap:10px;line-height:1.25}
+.brand small{font-size:15px;font-weight:500;color:var(--dim)}
+nav{border-bottom:1px solid var(--rule);font-size:15px}
+.hero{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;padding:46px 0 64px}
+.label{display:inline-block;font-size:14px;color:var(--green);font-weight:650;background:#e5f2dc;padding:4px 14px;border-radius:24px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(42px,5.35vw,74px);line-height:1.23;letter-spacing:-.045em;margin:22px 0}
+h1 span{color:var(--green);background:linear-gradient(transparent 74%,#d3f1aa 74% 93%,transparent 93%)}
+p,li{color:var(--dim)}
+.intro{max-width:27em;font-size:18px}
+.actions{margin:30px 0 12px;flex-wrap:wrap;gap:20px}
+.btn{background:var(--green);color:white;display:inline-flex;gap:10px;align-items:center;padding:14px 24px;border-radius:13px;font-size:17px}
+.btn:hover{color:white;background:#153f36}
+.note,footer{font-size:14px}
+figure{margin:0;position:relative}
+figure img{display:block;width:100%}
+figcaption{position:absolute;bottom:0;right:5%;font-size:12px;color:#61746b}
+.band{background:#edf3e8}
+section{padding:64px 0}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.4;margin-bottom:28px;letter-spacing:-.035em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+.steps b{color:var(--green);font-size:14px;display:inline-grid;place-items:center;background:#cff0ad;border-radius:50%;width:33px;height:33px}
+h3{font-size:21px;margin:14px 0 6px}
+.guide{display:grid;grid-template-columns:1fr 1.25fr;gap:8%}
+ol{padding-left:1.5em}
+li{padding-left:5px;margin-bottom:12px}
+li::marker{font-weight:bold;color:var(--green)}
+aside{border-left:4px solid #dd984f;background:#fcf0da;color:#683f20;padding:14px 18px;margin-top:22px;border-radius:0 10px 10px 0}
+details{border-bottom:1px solid #ccd9cc;padding:16px 0}
+summary{font-weight:650;cursor:pointer;color:var(--green)}
+details p{padding:12px 0 4px}
+code{overflow-wrap:anywhere;font-size:14px}
+footer{border-top:1px solid var(--rule);flex-wrap:wrap;gap:12px}
+@media(max-width:800px){
+nav div{gap:15px}nav{font-size:14px;gap:8px;padding:17px 0}.brand small{display:none}
+.hero,.steps,.guide{grid-template-columns:1fr;gap:28px}
+.hero{padding:40px 0 28px;gap:6px}
+h1{font-size:clamp(30px,10.8vw,60px);margin:16px 0}
+.intro{font-size:16px}.actions{margin-top:22px}.btn{font-size:16px;padding:13px 18px}
+figure{width:min(100%,460px);margin:auto}
+section{padding:40px 0}.guide{gap:42px}
+.steps article{position:relative;padding-left:46px}.steps b{position:absolute;left:0}h3{margin:0 0 4px;font-size:19px}
+}
+@media(max-width:380px){nav div{gap:10px}nav .brand{font-size:19px;gap:5px}nav img{width:29px;height:29px}.actions{gap:12px;font-size:14px}}
+</style>
+</head>
+<body>
+<header class="wrap"><nav aria-label="主导航">
+<a class="brand" href="./"><img src="logo.svg" alt="" width="38" height="38">暂存 <small>ZanCun</small></a>
+<div><a href="#start">安装指南</a><a href="#privacy">隐私说明</a><a href="https://github.com/LKMeng2001/ZanCun/issues">反馈 ↗</a></div>
+</nav></header>
+<main>
+<div class="wrap hero">
+<div>
+<span class="label">免费 · 无需注册 · 离线可用</span>
+<h1>给照片一个<span>保质期</span><br>把相册留给回忆</h1>
+<p class="intro">车开走了，车位照还在？用「暂存」拍照或截图，默认保存 3 天，到期自动清理。喜欢的照片可以永久保留。</p>
+<div class="actions"><a class="btn" href="https://github.com/LKMeng2001/ZanCun/releases/download/v0.9.0/ZanCun-0.9.0.apk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>下载安卓版 APK</a><a href="#start">如何安装 ↓</a></div>
+<p class="note">v0.9.0 测试版 · Android 10 及以上 · 约 61 KB</p>
+</div>
+<figure><img src="album.svg" alt="一张停车位照片和一张值得留下的日落小猫照片"><figcaption>功能示意图</figcaption></figure>
+</div>
+<div class="band"><section class="wrap">
+<h2>临时用的照片，拍的时候就定好留多久</h2>
+<div class="steps">
+<article><b>01</b><h3>拍下车位，截下取件码</h3><p>下拉快捷设置，点「暂存拍照」或「暂存截图」。拍照时也可以切到前置镜头。</p></article>
+<article><b>02</b><h3>留几小时，或是几天</h3><p>从 5 分钟到 365 天，保存期限自己选。想发给朋友，直接在微信里从相册选图。</p></article>
+<article><b>03</b><h3>舍不得删，就留下</h3><p>到期前打开暂存箱，选择延期，或点「永久保留」。照片会移到 ZanCun 相册，停止计时。</p></article>
+</div></section></div>
+<div class="wrap guide">
+<section id="start"><h2>第一次安装</h2>
+<ol><li>用安卓手机点上方下载按钮，确认文件名是 <code>ZanCun-0.9.0.apk</code>。下载来自 GitHub Releases。</li>
+<li>打开下载的 APK，确认来源可信后按系统提示安装。首次打开「暂存」，先用一张不重要的照片试试。</li>
+<li>下拉快捷设置，点「编辑」，将「暂存拍照」和「暂存截图」加入常用按钮。</li></ol>
+<aside><strong>到期会删除相册原图。</strong> 暂存箱和系统「暂存」相册共用同一张图片，在任一处删除都会同步，可能无法恢复。重要照片请提前永久保留。</aside>
+<details><summary>下载失败或想核对文件？</summary><p>打开 <a href="https://github.com/LKMeng2001/ZanCun/releases/tag/v0.9.0">v0.9.0 发布页</a>，在 Assets 下选择 APK 文件。Source code 压缩包不能用于安装。</p><p>APK 的 SHA-256 校验值<br><code>62083c5004a25022e0534e8d84b8ca0462f595d7cb6593b5dc20ede058ae25cb</code></p></details>
+</section>
+<section id="privacy"><h2>隐私与常见问题</h2>
+<details open><summary>照片会上传吗？</summary><p>「暂存」在手机本地处理图片，无需登录，不申请网络权限。若系统相册开启了云同步，照片仍可能被备份。云端副本和已发送给他人的图片不会随到期清理而删除。</p></details>
+<details><summary>为什么截图需要无障碍服务？</summary><p>跨应用截图需要在你点「暂存截图」时读取屏幕，画面可能包含敏感内容。仅在信任应用时开启。只用拍照可跳过此权限。相机用于拍照，通知用于到期提醒。</p></details>
+<details><summary>系统截图也会自动清理吗？</summary><p>普通系统截图不会自动纳入暂存。Android 11 及以上可通过「暂存截图」直接保存限时图片。Android 10 跨应用时调用系统截图，系统原图不会自动过期。部分受保护页面可能无法截图。</p></details>
+<details><summary>到期了，为什么图片还在？</summary><p>关机、强制停止应用或省电设置可能延迟清理。重命名或移走的照片可能无法清理。卸载或清除应用数据会丢失清理记录。</p></details>
+<details><summary>这个网站会收集什么信息？</summary><p>本页由 GitHub Pages 托管，未加入第三方统计脚本或广告。访问和下载由 GitHub 提供服务，详见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p></details>
+</section></div>
+</main>
+<footer class="wrap"><span>暂存 ZanCun · 把相册，留给回忆。</span><a href="https://github.com/LKMeng2001/ZanCun/releases">版本记录 ↗</a><a href="https://github.com/LKMeng2001/ZanCun">GitHub 仓库 ↗</a></footer>
+</body></html>
