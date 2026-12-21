@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>暂存 ZanCun · 给照片一个保质期</title>
-<meta name="description" content="暂存是一款免费的 Android 临时照片管理工具。拍照或截图时设好期限，到期自动清理，也能永久保留。下载安卓版，了解安装、权限和清理方式。">
+<meta name="description" content="暂存是一款免费的 Android 临时照片管理工具。默认保存 3 天，期限只需设一次，之后用「暂存」拍下的照片和截图到期自动删除。下载安卓版，了解安装、权限和清理方式。">
 <link rel="icon" href="logo.svg">
 <style>
 *{box-sizing:border-box}
@@ -33,6 +33,11 @@ p,li{color:var(--dim)}
 figure{margin:0;position:relative}
 figure img{display:block;width:100%}
 figcaption{position:absolute;bottom:0;right:5%;font-size:12px;color:#61746b}
+.story{border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px}
+.story h2{margin:12px 0 0;font-size:clamp(23px,2.45vw,34px)}
+.story em{font-style:normal;background:linear-gradient(transparent 72%,#ffe1ae 72% 95%,transparent 95%)}
+.story p+p{margin-top:12px}
+@media(max-width:800px){.story{grid-template-columns:1fr;gap:18px}}
 .band{background:#edf3e8}
 section{padding:64px 0}
 h2{font-size:clamp(26px,3vw,36px);line-height:1.4;margin-bottom:28px;letter-spacing:-.035em}
@@ -72,18 +77,24 @@ section{padding:40px 0}.guide{gap:42px}
 <div>
 <span class="label">免费 · 无需注册 · 离线可用</span>
 <h1>给照片一个<span>保质期</span><br>把相册留给回忆</h1>
-<p class="intro">车开走了，车位照还在？用「暂存」拍照或截图，默认保存 3 天，到期自动清理。喜欢的照片可以永久保留。</p>
+<p class="intro">用「暂存」拍照或截图，默认保存 3 天，到期自动删除。想换个期限？在首页改一次，之后就不用管了。</p>
 <div class="actions"><a class="btn" href="https://github.com/LKMeng2001/ZanCun/releases/download/v0.9.0/ZanCun-0.9.0.apk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>下载安卓版 APK</a><a href="#start">如何安装 ↓</a></div>
 <p class="note">v0.9.0 测试版 · Android 10 及以上 · 约 61 KB</p>
 </div>
 <figure><img src="album.svg" alt="一张停车位照片和一张值得留下的日落小猫照片"><figcaption>功能示意图</figcaption></figure>
 </div>
+<section class="wrap story">
+<div><span class="label">我为什么做「暂存」</span>
+<h2>两万多张照片塞满了手机，<br>我却找不到<em>那天的落日</em>。</h2></div>
+<div><p>我只想找一张旅行时拍的落日。翻了半天，先翻出一排地下车库的柱子，再往前是取件码、比价截图，还有一张外卖菜单。</p>
+<p>车早就开走了，快递也拆了。那些只用得上几小时的照片，怎么一留就是好几年？</p></div>
+</section>
 <div class="band"><section class="wrap">
-<h2>临时用的照片，拍的时候就定好留多久</h2>
+<h2>期限只设一次，到期自动删除</h2>
 <div class="steps">
-<article><b>01</b><h3>拍下车位，截下取件码</h3><p>下拉快捷设置，点「暂存拍照」或「暂存截图」。拍照时也可以切到前置镜头。</p></article>
-<article><b>02</b><h3>留几小时，或是几天</h3><p>从 5 分钟到 365 天，保存期限自己选。想发给朋友，直接在微信里从相册选图。</p></article>
-<article><b>03</b><h3>舍不得删，就留下</h3><p>到期前打开暂存箱，选择延期，或点「永久保留」。照片会移到 ZanCun 相册，停止计时。</p></article>
+<article><b>01</b><h3>默认留 3 天，打开就能用</h3><p>想换个期限，在首页点「保存 3 天后删除」，选一次就好。最短 5 分钟，最长 365 天。</p></article>
+<article><b>02</b><h3>随手拍，随手截</h3><p>下拉点「暂存拍照」或「暂存截图」。新图片都会沿用首页的期限，从各自保存时开始计时，不用逐张设置。</p></article>
+<article><b>03</b><h3>只管留下喜欢的</h3><p>到期后，「暂存」会自动删除相册里的原图。想多留几天就提前延期，想一直留着就点「永久保留」。</p></article>
 </div></section></div>
 <div class="wrap guide">
 <section id="start"><h2>第一次安装</h2>
